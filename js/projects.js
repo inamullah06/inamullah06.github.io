@@ -47,8 +47,8 @@ window.Portfolio.projects = [
     implementation: "The public repository is a framework-free web project with separate styles, an AI engine script, and a weather-particles script. AI-powered insights are described conditionally in the README and are not claimed as verified here.",
     notes: "Detailed challenges and lessons learned have not been published yet.",
     image: "assets/images/project-weather.webp",
-    repo: "https://github.com/inamullah06/Inrelligent-Weather",
-    liveUrl: "https://inamullah06.github.io/Inrelligent-Weather/"
+    repo: "https://github.com/inamullah06/Intelligent-Weather",
+    liveUrl: "https://inamullah06.github.io/Intelligent-Weather/"
   },
   {
     id: "github-analytics",
@@ -77,7 +77,6 @@ window.Portfolio.projects = [
     implementation: "The public repository contains a Flutter project structure with lib, test, mobile, web, and desktop targets. Machine-learning integration is not claimed as implemented.",
     notes: "Detailed challenges and lessons learned have not been published yet.",
     image: "assets/images/project-speech.webp",
-    repo: "https://github.com/inamullah06/Speech_Voice_Delect",
-    liveUrl: "https://inamullah06.github.io/Speech_Voice_Delect/"
+    repo: "https://github.com/inamullah06/Speech_Voice_Detect"
   }
 ];
